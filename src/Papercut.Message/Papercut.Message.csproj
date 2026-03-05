@@ -34,7 +34,7 @@
     </PackageReference>
     <PackageReference Include="Microsoft.Win32.Registry" Version="4.5.0" />
     <PackageReference Include="MimeKit">
-      <Version>2.1.2</Version>
+      <Version>4.15.1</Version>
     </PackageReference>
     <PackageReference Include="Serilog">
       <Version>2.8.0</Version>
